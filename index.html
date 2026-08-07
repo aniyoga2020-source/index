@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="bg">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Английски чрез йога™ — 12 карти за движение, английски и творчество</title>
+  <meta name="description" content="Английски чрез йога™ — комплект от 12 карти, които съчетават йога пози, английски думи и творчески упражнения за преживелищно учене. Цена: 18 €.">
+  <meta name="keywords" content="английски чрез йога, йога карти, английски език, учене чрез движение, образователни карти">
+  <meta name="theme-color" content="#8d5b77">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Английски чрез йога™">
+  <meta property="og:description" content="12 карти, които съчетават движение, английски език и творчество.">
+  <meta property="og:image" content="assets/karti.jpg">
+  <meta property="og:locale" content="bg_BG">
+  <link rel="canonical" href="https://yogacards.github.io/">
+  <style>
+    :root{
+      --ink:#352b34;
+      --muted:#6f626c;
+      --rose:#a86f8c;
+      --rose-dark:#754b63;
+      --cream:#fbf7f4;
+      --paper:#fffdfb;
+      --line:rgba(65,42,55,.12);
+      --shadow:0 22px 60px rgba(65,42,55,.12);
+      --radius:28px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;color:var(--ink);background:var(--cream);
+      font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+      line-height:1.6;
+    }
+    img{max-width:100%;display:block}
+    a{color:inherit}
+    .wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+    header{
+      position:sticky;top:0;z-index:20;background:rgba(251,247,244,.88);
+      backdrop-filter:blur(16px);border-bottom:1px solid var(--line)
+    }
+    nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{font-weight:800;letter-spacing:-.03em;text-decoration:none}
+    .brand span{color:var(--rose)}
+    .navlinks{display:flex;gap:24px;font-size:14px;color:var(--muted)}
+    .navlinks a{text-decoration:none}
+    .navlinks a:hover{color:var(--rose-dark)}
+    .nav-cta,.cta{
+      display:inline-flex;align-items:center;justify-content:center;gap:8px;
+      background:var(--rose-dark);color:white;text-decoration:none;font-weight:750;
+      border-radius:999px;padding:13px 20px;box-shadow:0 10px 25px rgba(117,75,99,.22);
+      transition:.2s transform,.2s box-shadow,.2s background;
+    }
+    .nav-cta:hover,.cta:hover{transform:translateY(-2px);background:#643f54;box-shadow:0 14px 30px rgba(117,75,99,.28)}
+    .hero{padding:70px 0 88px}
+    .hero-grid{display:grid;grid-template-columns:1fr 1.02fr;gap:70px;align-items:center}
+    .eyebrow{
+      display:inline-flex;align-items:center;gap:8px;color:var(--rose-dark);
+      font-weight:800;font-size:13px;letter-spacing:.08em;text-transform:uppercase
+    }
+    h1{font-size:clamp(44px,6vw,76px);line-height:.98;letter-spacing:-.055em;margin:18px 0 24px}
+    .lead{font-size:20px;color:var(--muted);max-width:610px}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+    .secondary{
+      display:inline-flex;align-items:center;justify-content:center;text-decoration:none;
+      border:1px solid var(--line);background:white;border-radius:999px;padding:12px 18px;font-weight:700
+    }
+    .price{margin-top:18px;font-size:15px;color:var(--muted)}
+    .price strong{font-size:22px;color:var(--ink)}
+    .hero-media{position:relative}
+    .hero-media img{width:100%;border-radius:34px;box-shadow:var(--shadow);aspect-ratio:1;object-fit:cover}
+    .float-card{
+      position:absolute;left:-28px;bottom:26px;background:rgba(255,253,251,.94);
+      padding:16px 18px;border-radius:20px;box-shadow:0 18px 45px rgba(65,42,55,.18);
+      border:1px solid rgba(255,255,255,.7);font-size:14px
+    }
+    .float-card b{display:block;font-size:18px}
+    section{padding:92px 0}
+    .soft{background:#f3e9ee}
+    .section-head{max-width:720px;margin-bottom:44px}
+    .section-head h2{font-size:clamp(32px,4vw,50px);line-height:1.05;letter-spacing:-.04em;margin:10px 0 14px}
+    .section-head p{font-size:18px;color:var(--muted);margin:0}
+    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .feature{
+      background:var(--paper);padding:28px;border:1px solid var(--line);border-radius:var(--radius)
+    }
+    .num{font-weight:900;color:var(--rose);font-size:14px}
+    .feature h3{margin:28px 0 8px;font-size:21px}
+    .feature p{margin:0;color:var(--muted)}
+    .example{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
+    .card-frame{background:white;border-radius:24px;padding:12px;box-shadow:var(--shadow);border:1px solid var(--line)}
+    .card-frame img{width:100%;border-radius:16px}
+    .caption{padding:16px 8px 4px;color:var(--muted);font-size:14px}
+    .process{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .step{padding:26px;border-top:2px solid var(--rose)}
+    .step h3{margin:10px 0 6px}
+    .step p{margin:0;color:var(--muted)}
+    .order{
+      background:linear-gradient(135deg,#6d465c,#9b6882);color:white;border-radius:36px;padding:54px;
+      display:grid;grid-template-columns:1fr auto;gap:40px;align-items:center;box-shadow:var(--shadow)
+    }
+    .order h2{font-size:clamp(34px,4vw,54px);line-height:1.02;letter-spacing:-.04em;margin:0 0 14px}
+    .order p{margin:0;max-width:650px;color:rgba(255,255,255,.82)}
+    .order .cta{background:white;color:var(--rose-dark);white-space:nowrap}
+    .order .cta:hover{background:#fff7fb}
+    footer{padding:35px 0 50px;color:var(--muted);font-size:14px}
+    .footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:25px}
+    .email{font-weight:700;color:var(--rose-dark);text-decoration:none}
+    @media(max-width:850px){
+      .navlinks{display:none}
+      .hero{padding-top:44px}
+      .hero-grid,.example{grid-template-columns:1fr;gap:40px}
+      .features,.process{grid-template-columns:1fr}
+      .float-card{left:14px;bottom:14px}
+      .order{grid-template-columns:1fr;padding:36px 28px}
+      .order .cta{justify-self:start}
+    }
+    @media(max-width:520px){
+      .wrap{width:min(100% - 28px,1120px)}
+      nav{height:64px}
+      .nav-cta{padding:10px 15px;font-size:13px}
+      h1{font-size:48px}
+      .lead{font-size:18px}
+      section{padding:68px 0}
+    }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Product",
+    "name":"Английски чрез йога™",
+    "description":"Комплект от 12 карти, които съчетават движение, английски език и творчески подходи за преживелищно учене.",
+    "image":"https://yogacards.github.io/assets/karti.jpg",
+    "offers":{
+      "@type":"Offer",
+      "price":"18",
+      "priceCurrency":"EUR",
+      "availability":"https://schema.org/InStock",
+      "url":"https://yogacards.github.io/"
+    }
+  }
+  </script>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="#">Английски <span>чрез йога™</span></a>
+      <div class="navlinks">
+        <a href="#za-kartite">За картите</a>
+        <a href="#primer">Пример</a>
+        <a href="#porachka">Поръчка</a>
+      </div>
+      <a class="nav-cta" href="mailto:ani.yoga2020@gmail.com?subject=Поръчка%20на%20„Английски%20чрез%20йога“">Поръчай</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">12 карти · движение · английски · творчество</div>
+        <h1>Научи английски.<br><span style="color:var(--rose)">Раздвижи думите.</span></h1>
+        <p class="lead">
+          „Английски чрез йога™“ съчетава йога пози, английски език и творчески упражнения,
+          така че ученето да се превърне в живо преживяване за тялото, въображението и емоциите.
+        </p>
+        <div class="hero-actions">
+          <a class="cta" href="mailto:ani.yoga2020@gmail.com?subject=Поръчка%20на%20„Английски%20чрез%20йога“&body=Здравейте,%0AИскам%20да%20поръчам%20комплекта%20„Английски%20чрез%20йога“.%0AМоля,%20изпратете%20ми%20информация%20за%20поръчката.">Поръчай комплекта →</a>
+          <a class="secondary" href="#primer">Виж примерна карта</a>
+        </div>
+        <div class="price">Комплект от 12 карти · <strong>18 €</strong></div>
+      </div>
+      <div class="hero-media">
+        <img src="assets/karti.jpg" alt="Комплект карти „Английски чрез йога“ върху розов фон" loading="eager">
+        <div class="float-card"><b>12 карти</b>една идея: учене чрез преживяване</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="za-kartite" class="soft">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Какво има във всяка карта</div>
+        <h2>Повече от думи на лист.</h2>
+        <p>Всяка карта свързва движение, език и лична рефлексия в един цялостен учебен момент.</p>
+      </div>
+      <div class="features">
+        <article class="feature">
+          <div class="num">01</div>
+          <h3>Йога поза</h3>
+          <p>Поза, която превръща новата дума в действие и телесно преживяване.</p>
+        </article>
+        <article class="feature">
+          <div class="num">02</div>
+          <h3>Английски думи</h3>
+          <p>Нови думи и езиков материал, свързани директно с темата и движението.</p>
+        </article>
+        <article class="feature">
+          <div class="num">03</div>
+          <h3>Творческо упражнение</h3>
+          <p>Задачи, вдъхновени от арт терапията и психодрамата, които отварят пространство за въображение и личен смисъл.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="primer">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Виж една от картите</div>
+        <h2>„Bow“ — дума, поза и идея.</h2>
+        <p>Примерната карта показва как движението и английският се срещат в една кратка, ясна задача.</p>
+      </div>
+      <div class="example">
+        <figure class="card-frame">
+          <img src="assets/card-1.png" alt="Лице на примерна карта Bow с йога поза" loading="lazy">
+          <figcaption class="caption">Лице — позата и инструкциите за движение.</figcaption>
+        </figure>
+        <figure class="card-frame">
+          <img src="assets/card-2.png" alt="Гръб на примерна карта Bow с английски думи и въпрос за размисъл" loading="lazy">
+          <figcaption class="caption">Гръб — думи за учене и въпрос за Play & Reflect.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="soft">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Как работи</div>
+        <h2>От движение към смисъл.</h2>
+      </div>
+      <div class="process">
+        <div class="step"><strong>01</strong><h3>Избери карта</h3><p>Вземи една поза и се запознай с новите английски думи.</p></div>
+        <div class="step"><strong>02</strong><h3>Движи се и говори</h3><p>Следвай инструкциите и свържи езика с конкретно телесно действие.</p></div>
+        <div class="step"><strong>03</strong><h3>Play & Reflect</h3><p>Завърши с творчески въпрос, който пренася наученото в лично преживяване.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="porachka">
+    <div class="wrap">
+      <div class="order">
+        <div>
+          <h2>Готови ли сте да учите в движение?</h2>
+          <p>Поръчайте комплекта „Английски чрез йога™“ и превърнете английския в преживяване, което се усеща, вижда и запомня.</p>
+        </div>
+        <a class="cta" href="mailto:ani.yoga2020@gmail.com?subject=Поръчка%20на%20„Английски%20чрез%20йога“&body=Здравейте,%0AИскам%20да%20поръчам%20комплекта%20„Английски%20чрез%20йога“.%0AМоля,%20изпратете%20ми%20информация%20за%20поръчката.">Поръчай за 18 € →</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap footer-inner">
+    <div>© 2026 Английски чрез йога™</div>
+    <div>Поръчки и въпроси: <a class="email" href="mailto:ani.yoga2020@gmail.com">ani.yoga2020@gmail.com</a></div>
+  </div>
+</footer>
+</body>
+</html>
